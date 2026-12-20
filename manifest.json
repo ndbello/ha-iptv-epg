@@ -1,0 +1,12 @@
+{
+  "domain": "iptv_epg",
+  "name": "IPTV EPG",
+  "codeowners": ["@ndbello"],
+  "config_flow": true,
+  "documentation": "https://github.com/ndbello/ha-iptv-epg",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/ndbello/ha-iptv-epg/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

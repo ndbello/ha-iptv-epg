@@ -1,0 +1,58 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "IPTV EPG",
+        "description": "Paste your provider's XMLTV guide link. It is stored only in Home Assistant.",
+        "data": {
+          "url": "XMLTV guide link",
+          "channels": "Channels (one per line; 'Name = guide name' to force)",
+          "refresh_hours": "Download the guide every"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "The link must start with http:// or https://"
+    },
+    "abort": {}
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "IPTV EPG",
+        "description": "Leave the link empty to keep the current one.",
+        "data": {
+          "url": "New XMLTV guide link",
+          "channels": "Channels (one per line; 'Name = guide name' to force)",
+          "refresh_hours": "Download the guide every"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "The link must start with http:// or https://"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "programacao_agora": {
+        "name": "Programação agora"
+      }
+    }
+  },
+  "services": {
+    "buscar_canal": {
+      "name": "Find channel in guide",
+      "description": "Lists guide channels whose name contains the text.",
+      "fields": {
+        "texto": {
+          "name": "Text",
+          "description": "Part of the channel name."
+        }
+      }
+    },
+    "atualizar": {
+      "name": "Download guide now",
+      "description": "Downloads the XMLTV guide again."
+    }
+  }
+}

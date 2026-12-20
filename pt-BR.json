@@ -1,0 +1,58 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "IPTV EPG",
+        "description": "Cole o link do guia XMLTV do seu provedor (por exemplo http://servidor:porta/xmltv.php?username=...&password=...). O link fica guardado só no Home Assistant.",
+        "data": {
+          "url": "Link do guia XMLTV",
+          "channels": "Canais (um por linha; use 'Nome = nome no guia' para forçar)",
+          "refresh_hours": "Baixar o guia a cada"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "O link precisa começar com http:// ou https://"
+    },
+    "abort": {}
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "IPTV EPG",
+        "description": "Deixe o link em branco para manter o atual.",
+        "data": {
+          "url": "Novo link do guia XMLTV",
+          "channels": "Canais (um por linha; use 'Nome = nome no guia' para forçar)",
+          "refresh_hours": "Baixar o guia a cada"
+        }
+      }
+    },
+    "error": {
+      "invalid_url": "O link precisa começar com http:// ou https://"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "programacao_agora": {
+        "name": "Programação agora"
+      }
+    }
+  },
+  "services": {
+    "buscar_canal": {
+      "name": "Buscar canal no guia",
+      "description": "Lista os canais do guia cujo nome contém o texto.",
+      "fields": {
+        "texto": {
+          "name": "Texto",
+          "description": "Parte do nome do canal."
+        }
+      }
+    },
+    "atualizar": {
+      "name": "Baixar o guia agora",
+      "description": "Baixa o guia XMLTV de novo."
+    }
+  }
+}

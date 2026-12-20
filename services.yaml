@@ -1,0 +1,8 @@
+buscar_canal:
+  fields:
+    texto:
+      required: true
+      example: globo
+      selector:
+        text:
+atualizar:
