@@ -1,1 +1,1 @@
-{"name": "IPTV EPG", "render_readme": true, "homeassistant": "2025.1.0"}
+{"name": "IPTV EPG", "content_in_root": true, "render_readme": true, "homeassistant": "2025.1.0"}
